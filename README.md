@@ -15,5 +15,6 @@
 
 ## Контакты
 
-- GitHub: _(после публикации репозитория)_
+- GitHub: [github.com/shcherbakc](https://github.com/shcherbakc)
+- Telegram: [t.me/shcherbakc](https://t.me/shcherbakc)
 - DataLens (FinProgress): [FinProgress мониторинг оттока](https://datalens.yandex/gwm0d4w2rdb2z?_share_link=public)
